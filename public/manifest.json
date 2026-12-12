@@ -1,0 +1,26 @@
+{
+  "name": "SIMPATI BKAD - Sistem Manajemen Penugasan Terintegrasi",
+  "short_name": "SIMPATI BKAD",
+  "description": "Sistem Manajemen Penugasan dan Pelaporan Terintegrasi BKAD Kabupaten Seruyan",
+  "start_url": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#0f3d2e",
+  "theme_color": "#0f3d2e",
+  "orientation": "any",
+  "scope": "/",
+  "lang": "id",
+  "categories": ["productivity", "business", "utilities"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/badge-72.png", "sizes": "72x72", "type": "image/png", "purpose": "monochrome" }
+  ],
+  "shortcuts": [
+    { "name": "Dashboard", "short_name": "Dashboard", "url": "/?view=dashboard", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Daftar Tugas", "short_name": "Tugas", "url": "/?view=tasks", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Papan Tugas", "short_name": "Papan", "url": "/?view=board", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
